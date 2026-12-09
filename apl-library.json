@@ -1,20 +1,20 @@
 {
-  "name": "whisper_ctranslate2",
-  "package": "whisper-ctranslate2",
-  "version": "1.0.0",
-  "title": "مكتبة whisper_ctranslate2 — مكتبة whisper_ctranslate2 للغة APL للغة APL",
-  "description": "مكتبة whisper_ctranslate2 للغة APL. كلمات عربية للغة APL تلف حزمة whisper_ctranslate2.",
-  "entry": "whisper_ctranslate2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "whisper-ctranslate2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "whisper_ctranslate2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-whisper_ctranslate2"
+ "name": "whisper_ctranslate2",
+ "package": "whisper-ctranslate2",
+ "version": "1.0.0",
+ "title": "مكتبة whisper_ctranslate2 للغة APL",
+ "description": "مكتبة whisper_ctranslate2 للغة APL. كلمات عربية للغة APL تلف حزمة whisper_ctranslate2.",
+ "entry": "whisper_ctranslate2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "whisper-ctranslate2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "whisper_ctranslate2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-whisper_ctranslate2"
 }
